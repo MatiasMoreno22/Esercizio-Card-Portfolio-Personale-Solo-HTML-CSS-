@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio</title>
+
+  <style>
+
+    /* Stile base della pagina */
+    body {
+      font-family: Arial;
+      background-color: #f2f2f2;
+      padding: 20px;
+    }
+
+    /* Header e footer centrati */
+    header, footer {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    /* Griglia: 3 colonne */
+    .portfolio {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    /* Card: sfondo bianco, bordi morbidi, effetto hover */
+    .card {
+      background-color: white;
+      padding: 15px;
+      border-radius: 8px;
+      border: 1px solid #ddd;
+      transition: 0.3s;
+      display: flex;           
+      flex-direction: column;  
+      gap: 10px;               
+    }
+
+    /* Immagine della card */
+    .card img {
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    /* Effetto hover*/
+    .card:hover {
+      transform: scale(1.03);
+      box-shadow: 0 0 12px rgba(0,0,0,0.25);
+    }
+
+    /* Badge categoria */
+    .badge {
+      background-color: #0077ff;
+      color: white;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      display: inline-block;
+      width: fit-content;
+    }
+
+    /* Bottone*/
+    .bottone {
+      background-color: black;
+      color: white;
+      padding: 6px 12px;
+      border-radius: 5px;
+      text-decoration: none;
+      width: fit-content;
+    }
+
+    /* Responsive: sotto 768px le card vanno in colonna */
+    @media (max-width: 768px) {
+      .portfolio {
+        grid-template-columns: 1fr;
+      }
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <header>
+    <h1>Il mio Portfolio</h1>
+  </header>
+
+  <section class="portfolio">
+
+    <!-- CARD 1 - WEB -->
+    <!-- Planner scolastico digitale -->
+    <article class="card">
+      <span class="badge">Web</span>
+      <img src="https://img.freepik.com/foto-gratuito/dita-di-notare-riempimento-giornalista-rapporto_1150-1044.jpg?semt=ais_hybrid&w=740&q=80" alt="Planner scolastico digitale">
+      <h2>Planner Scolastico Digitale</h2>
+      <p>Una pagina web pensata per aiutare gli studenti a segnare compiti, organizzare verifiche, gestire gli orari e ricordare le scadenze importanti.</p>
+      <a href="#" class="bottone">Scopri di più</a>
+    </article>
+
+    <!-- CARD 2 - APP -->
+    <!-- Gestore di appunti NoteFlow -->
+    <article class="card">
+      <span class="badge">App</span>
+      <img src="https://img.freepik.com/foto-gratuito/concetto-di-piatto-laico-scrivania-con-modello-di-smartphone_23-2148111430.jpg" alt="Gestore di appunti NoteFlow">
+      <h2>NoteFlow – Gestore di Appunti</h2>
+      <p>Un’idea di app dedicata agli studenti per salvare appunti, riassunti, idee veloci e link utili in un unico spazio ordinato e sempre accessibile.</p>
+      <a href="#" class="bottone">Scopri di più</a>
+    </article>
+
+    <!-- CARD 3 - DESIGN -->
+    <!-- Concept grafico StudyTrack -->
+    <article class="card">
+      <span class="badge">Design</span>
+      <img src="https://img.freepik.com/foto-gratuito/vista-dall-alto-di-un-telefono-cellulare-su-una-scrivania-diagramma_1163-2765.jpg" alt="Concept grafico StudyTrack">
+      <h2>StudyTrack – Concept Grafico</h2>
+      <p>Un concept grafico pensato per visualizzare abitudini di studio, progressi settimanali e obiettivi personali in modo chiaro e motivante.</p>
+      <a href="#" class="bottone">Scopri di più</a>
+    </article>
+
+  </section>
+
+  <footer>
+    <p>© 2026 - Matias</p>
+  </footer>
+
+</body>
+</html>
